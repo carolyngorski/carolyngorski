@@ -1,9 +1,12 @@
-# 💫 About Me:
-Hi, I'm Carolyn :)<br>I'm currently learning python and swift<br>I'm interested in cybersecurity as well as app development <br>I'm looking to collaborate on any app development projects about mental health or self care!<br>Feel free to reach out to me at cgorski@fordham.edu or my instagram @carolyn_gorskii 
-
+# About Me:
+Hi, I'm Carolyn :)
+I'm a Computer Science and Mathematics grad (Fordham '23) with a cybersecurity and Linux background.
+I'm currently building my Python and SQL skills. My latest project is TikTok Tracker, which analyzes my TikTok Shop data.
+I'm interested in software engineering roles in banking and finance, and open to other industries too.
+Feel free to reach out at cgorski@fordham.edu or on LinkedIn.
 
 ## 🌐 Socials:
-[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/carolyngorskii) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/carolyn_gorskii) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Carolyn Gorski ) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/carolyngorski12) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@carolyngorskicg) 
+[![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/carolyngorskii) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/carolyn_gorskii) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/carolyngorski) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/carolyngorski12) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@carolyngorskicg) 
 
 # 💻 Tech Stack:
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
